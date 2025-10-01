@@ -1,0 +1,338 @@
+{
+  "ERB Output Tag": {
+    "prefix": "pe",
+    "body": ["<%= $1 %>$0"],
+    "description": "ERB output tag"
+  },
+  "ERB Execution Tag": {
+    "prefix": "pc",
+    "body": ["<% $1 %>$0"],
+    "description": "ERB execution tag (no output)"
+  },
+  "ERB Comment": {
+    "prefix": "pco",
+    "body": ["<%# $1 %>$0"],
+    "description": "ERB comment"
+  },
+  "Link To": {
+    "prefix": "lt",
+    "body": ["<%= link_to '${1:text}', ${2:path} %>$0"],
+    "description": "link_to helper"
+  },
+  "Link To with Block": {
+    "prefix": "ltb",
+    "body": ["<%= link_to ${1:path} do %>", "  $2", "<% end %>$0"],
+    "description": "link_to with block"
+  },
+  "Image Tag": {
+    "prefix": "img",
+    "body": [
+      "<%= image_tag '${1:image.png}'${2:, alt: '${3:description}'} %>$0"
+    ],
+    "description": "image_tag helper"
+  },
+  "Form With": {
+    "prefix": "ffw",
+    "body": [
+      "<%= form_with model: ${1:@model}${2:, url: ${3:path}} do |f| %>",
+      "  $4",
+      "<% end %>$0"
+    ],
+    "description": "form_with helper"
+  },
+  "Form For": {
+    "prefix": "ff",
+    "body": ["<%= form_for ${1:@model} do |f| %>", "  $2", "<% end %>$0"],
+    "description": "form_for helper"
+  },
+  "Text Field": {
+    "prefix": "ftf",
+    "body": [
+      "<%= f.text_field :${1:attribute}${2:, class: '${3:form-control}'} %>$0"
+    ],
+    "description": "form text_field"
+  },
+  "Text Area": {
+    "prefix": "fta",
+    "body": [
+      "<%= f.text_area :${1:attribute}${2:, class: '${3:form-control}'} %>$0"
+    ],
+    "description": "form text_area"
+  },
+  "Email Field": {
+    "prefix": "fem",
+    "body": [
+      "<%= f.email_field :${1:email}${2:, class: '${3:form-control}'} %>$0"
+    ],
+    "description": "form email_field"
+  },
+  "Password Field": {
+    "prefix": "fpw",
+    "body": [
+      "<%= f.password_field :${1:password}${2:, class: '${3:form-control}'} %>$0"
+    ],
+    "description": "form password_field"
+  },
+  "Submit Button": {
+    "prefix": "fsb",
+    "body": [
+      "<%= f.submit '${1:Submit}'${2:, class: '${3:btn btn-primary}'} %>$0"
+    ],
+    "description": "form submit button"
+  },
+  "Label": {
+    "prefix": "fl",
+    "body": ["<%= f.label :${1:attribute}${2:, '${3:Label}'} %>$0"],
+    "description": "form label"
+  },
+  "Check Box": {
+    "prefix": "fcb",
+    "body": ["<%= f.check_box :${1:attribute} %>$0"],
+    "description": "form check_box"
+  },
+  "Radio Button": {
+    "prefix": "frb",
+    "body": ["<%= f.radio_button :${1:attribute}, '${2:value}' %>$0"],
+    "description": "form radio_button"
+  },
+  "Select": {
+    "prefix": "fse",
+    "body": [
+      "<%= f.select :${1:attribute}, ${2:options}${3:, {}, { class: '${4:form-control}' \\}} %>$0"
+    ],
+    "description": "form select"
+  },
+  "Collection Select": {
+    "prefix": "fcs",
+    "body": [
+      "<%= f.collection_select :${1:attribute}, ${2:collection}, :${3:id}, :${4:name}${5:, {}, { class: '${6:form-control}' \\}} %>$0"
+    ],
+    "description": "form collection_select"
+  },
+  "Hidden Field": {
+    "prefix": "fhf",
+    "body": ["<%= f.hidden_field :${1:attribute} %>$0"],
+    "description": "form hidden_field"
+  },
+  "File Field": {
+    "prefix": "fff",
+    "body": [
+      "<%= f.file_field :${1:attribute}${2:, class: '${3:form-control}'} %>$0"
+    ],
+    "description": "form file_field"
+  },
+  "Number Field": {
+    "prefix": "fnf",
+    "body": [
+      "<%= f.number_field :${1:attribute}${2:, class: '${3:form-control}'} %>$0"
+    ],
+    "description": "form number_field"
+  },
+  "Date Field": {
+    "prefix": "fdf",
+    "body": [
+      "<%= f.date_field :${1:attribute}${2:, class: '${3:form-control}'} %>$0"
+    ],
+    "description": "form date_field"
+  },
+  "If Statement": {
+    "prefix": "if",
+    "body": ["<% if ${1:condition} %>", "  $2", "<% end %>$0"],
+    "description": "if statement"
+  },
+  "If Else Statement": {
+    "prefix": "ife",
+    "body": [
+      "<% if ${1:condition} %>",
+      "  $2",
+      "<% else %>",
+      "  $3",
+      "<% end %>$0"
+    ],
+    "description": "if-else statement"
+  },
+  "Unless Statement": {
+    "prefix": "unl",
+    "body": ["<% unless ${1:condition} %>", "  $2", "<% end %>$0"],
+    "description": "unless statement"
+  },
+  "Each Loop": {
+    "prefix": "each",
+    "body": [
+      "<% ${1:collection}.each do |${2:item}| %>",
+      "  $3",
+      "<% end %>$0"
+    ],
+    "description": "each loop"
+  },
+  "Each with Index": {
+    "prefix": "eachi",
+    "body": [
+      "<% ${1:collection}.each_with_index do |${2:item}, ${3:index}| %>",
+      "  $4",
+      "<% end %>$0"
+    ],
+    "description": "each_with_index loop"
+  },
+  "Render Partial": {
+    "prefix": "rp",
+    "body": ["<%= render '${1:partial}'${2:, ${3:locals}: ${4:value}} %>$0"],
+    "description": "render partial"
+  },
+  "Render Collection": {
+    "prefix": "rpc",
+    "body": [
+      "<%= render partial: '${1:partial}', collection: ${2:@collection} %>$0"
+    ],
+    "description": "render partial with collection"
+  },
+  "Content For": {
+    "prefix": "cf",
+    "body": ["<% content_for :${1:name} do %>", "  $2", "<% end %>$0"],
+    "description": "content_for block"
+  },
+  "Yield": {
+    "prefix": "yield",
+    "body": ["<%= yield${1: :${2:name}} %>$0"],
+    "description": "yield"
+  },
+  "Turbo Frame": {
+    "prefix": "tf",
+    "body": [
+      "<%= turbo_frame_tag '${1:frame_id}' do %>",
+      "  $2",
+      "<% end %>$0"
+    ],
+    "description": "turbo_frame_tag"
+  },
+  "Turbo Stream From": {
+    "prefix": "tsf",
+    "body": ["<%= turbo_stream_from ${1:model} %>$0"],
+    "description": "turbo_stream_from"
+  },
+  "Button To": {
+    "prefix": "bt",
+    "body": [
+      "<%= button_to '${1:text}', ${2:path}, method: :${3:post}${4:, class: '${5:btn}'} %>$0"
+    ],
+    "description": "button_to helper"
+  },
+  "Simple Format": {
+    "prefix": "sf",
+    "body": ["<%= simple_format ${1:text} %>$0"],
+    "description": "simple_format helper"
+  },
+  "Sanitize": {
+    "prefix": "san",
+    "body": ["<%= sanitize ${1:content} %>$0"],
+    "description": "sanitize helper"
+  },
+  "Truncate": {
+    "prefix": "trc",
+    "body": ["<%= truncate ${1:text}, length: ${2:30} %>$0"],
+    "description": "truncate helper"
+  },
+  "Number to Currency": {
+    "prefix": "ntc",
+    "body": ["<%= number_to_currency ${1:number} %>$0"],
+    "description": "number_to_currency helper"
+  },
+  "Time Ago in Words": {
+    "prefix": "taiw",
+    "body": ["<%= time_ago_in_words ${1:time} %>$0"],
+    "description": "time_ago_in_words helper"
+  },
+  "Distance of Time in Words": {
+    "prefix": "dotiw",
+    "body": ["<%= distance_of_time_in_words ${1:from_time}, ${2:to_time} %>$0"],
+    "description": "distance_of_time_in_words helper"
+  },
+  "Flash Message": {
+    "prefix": "flash",
+    "body": [
+      "<% flash.each do |type, message| %>",
+      "  <div class=\"alert alert-<%= type %>\">",
+      "    <%= message %>",
+      "  </div>",
+      "<% end %>$0"
+    ],
+    "description": "flash messages loop"
+  },
+  "Errors": {
+    "prefix": "err",
+    "body": [
+      "<% if ${1:@model}.errors.any? %>",
+      "  <div class=\"error-messages\">",
+      "    <h2><%= pluralize(${1:@model}.errors.count, 'error') %> prohibited this from being saved:</h2>",
+      "    <ul>",
+      "      <% ${1:@model}.errors.full_messages.each do |message| %>",
+      "        <li><%= message %></li>",
+      "      <% end %>",
+      "    </ul>",
+      "  </div>",
+      "<% end %>$0"
+    ],
+    "description": "error messages display"
+  },
+  "Asset Path": {
+    "prefix": "ap",
+    "body": ["<%= asset_path '${1:file}' %>$0"],
+    "description": "asset_path helper"
+  },
+  "Stylesheet Link Tag": {
+    "prefix": "slt",
+    "body": [
+      "<%= stylesheet_link_tag '${1:application}'${2:, media: 'all'} %>$0"
+    ],
+    "description": "stylesheet_link_tag"
+  },
+  "JavaScript Include Tag": {
+    "prefix": "jit",
+    "body": ["<%= javascript_include_tag '${1:application}' %>$0"],
+    "description": "javascript_include_tag"
+  },
+  "CSRF Meta Tags": {
+    "prefix": "csrf",
+    "body": ["<%= csrf_meta_tags %>$0"],
+    "description": "csrf_meta_tags"
+  },
+  "Content Tag": {
+    "prefix": "ct",
+    "body": [
+      "<%= content_tag :${1:div}, '${2:content}'${3:, class: '${4:class-name}'} %>$0"
+    ],
+    "description": "content_tag helper"
+  },
+  "Tag": {
+    "prefix": "tag",
+    "body": [
+      "<%= tag.${1:div} '${2:content}'${3:, class: '${4:class-name}'} %>$0"
+    ],
+    "description": "tag helper"
+  },
+  "Safe Join": {
+    "prefix": "sj",
+    "body": ["<%= safe_join ${1:array}, '${2: }' %>$0"],
+    "description": "safe_join helper"
+  },
+  "Pluralize": {
+    "prefix": "plur",
+    "body": ["<%= pluralize ${1:count}, '${2:word}' %>$0"],
+    "description": "pluralize helper"
+  },
+  "Cycle": {
+    "prefix": "cyc",
+    "body": ["<%= cycle '${1:odd}', '${2:even}' %>$0"],
+    "description": "cycle helper"
+  },
+  "Capture": {
+    "prefix": "cap",
+    "body": ["<% ${1:variable} = capture do %>", "  $2", "<% end %>$0"],
+    "description": "capture block"
+  },
+  "Provide": {
+    "prefix": "prov",
+    "body": ["<% provide :${1:name}, '${2:value}' %>$0"],
+    "description": "provide helper"
+  }
+}
